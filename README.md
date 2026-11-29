@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **本仓库已归档并合并至统一仓库 [7yunluo/Hikaria](https://github.com/7yunluo/Hikaria)**（位于 `desktopApp/` 模块）。后续桌面端开发、Issue 与发布均在统一仓库进行。
+
 # Hikaria-Desktop
 
 **Hikaria-Desktop**（Hikaria 琉光 桌面客户端）是一款基于 Kotlin 与 Compose Multiplatform 构建的跨平台第三方即时通讯桌面客户端，配合中继服务 [Hikaria-Bifröst](https://github.com/7yunluo/Hikaria-Bifrost)（Icalingua Socket.IO 协议）使用。
